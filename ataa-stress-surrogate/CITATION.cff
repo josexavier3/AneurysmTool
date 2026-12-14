@@ -26,9 +26,6 @@ authors:
   - given-names: Moisés
     family-names: Brito
     orcid: https://orcid.org/0000-0002-7024-9958
-  - given-names: Stéphane
-    family-names: Avril
-    orcid: https://orcid.org/0000-0002-8604-7736
   - given-names: José
     family-names: Xavier
     orcid: https://orcid.org/0000-0002-7836-4598
@@ -71,9 +68,6 @@ preferred-citation:
     - given-names: Moisés
       family-names: Brito
       orcid: https://orcid.org/0000-0002-7024-9958
-    - given-names: Stéphane
-      family-names: Avril
-      orcid: https://orcid.org/0000-0002-8604-7736
     - given-names: José
       family-names: Xavier
       orcid: https://orcid.org/0000-0002-7836-4598
