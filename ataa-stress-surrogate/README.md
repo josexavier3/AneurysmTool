@@ -3,8 +3,8 @@
 This is the `ataa-stress-surrogate` component of the
 [AneurysmTool](https://github.com/josexavier3/AneurysmTool)
 repository. It accompanies the
-manuscript *A deep neural network surrogate for ascending thoracic aortic aneurysm wall
-stress: accuracy, uncertainty and domain transfer*.
+manuscript *Accuracy and Predictive Uncertainty of Neural Network Surrogates for Finite Element
+Stress Fields on Synthetic and Imaging-Derived Aortic Geometries* (*Bioengineering*, MDPI).
 
 > **Released.** Version 1.0.0 is archived on Zenodo as its own record,
 > [doi:10.5281/zenodo.24291234](https://doi.org/10.5281/zenodo.24291234). Cite that DOI rather

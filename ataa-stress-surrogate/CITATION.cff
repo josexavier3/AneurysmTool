@@ -1,12 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software, cite the software component and the accompanying article."
 type: software
-title: "ataa-stress-surrogate: a deep-learning surrogate of ATAA wall mechanics"
+title: "ataa-stress-surrogate: Neural Network Surrogates for Finite Element Stress Fields on Synthetic and Imaging-Derived Aortic Geometries"
 abstract: >-
-  A geometry-grouped deep-learning surrogate that maps a compact description of ascending
-  thoracic aortic aneurysm geometry, material properties, and pressure to nodal stress and
-  deformation-tensor fields. Includes the model definition, scalers, a patient-free synthetic
-  example, and the training and evaluation pipeline; trained weights are intentionally excluded.
+  Deep-learning surrogate model for the structural wall mechanics of ascending thoracic aortic
+  aneurysms (ATAAs), in which a multilayer perceptron maps ten geometric, constitutive and
+  pressure-loading parameters to the nodal second Piola–Kirchhoff stress field across the
+  aneurysmal wall. Provides the network architecture definition, fitted input and output scaling
+  parameters, a patient-free synthetic worked example, and the complete software pipeline used for
+  geometry-grouped training, reduced-order baseline comparisons and uncertainty evaluation; trained
+  network weights and clinical data are intentionally excluded.
 authors:
   - given-names: João
     family-names: Vau
@@ -40,15 +43,16 @@ date-released: 2026-11-16
 doi: 10.5281/zenodo.24291234
 keywords:
   - ascending thoracic aortic aneurysm
-  - computational solid mechanics
-  - surrogate model
-  - deep learning
+  - finite element analysis
+  - surrogate modelling
+  - statistical shape model
   - uncertainty quantification
+  - domain shift
 preferred-citation:
   type: article
   title: >-
-    A deep neural network surrogate for ascending thoracic aortic aneurysm wall stress:
-    accuracy, uncertainty and domain transfer
+    Accuracy and Predictive Uncertainty of Neural Network Surrogates for Finite Element Stress
+    Fields on Synthetic and Imaging-Derived Aortic Geometries
   authors:
     - given-names: João
       family-names: Vau
@@ -71,6 +75,6 @@ preferred-citation:
     - given-names: José
       family-names: Xavier
       orcid: https://orcid.org/0000-0002-7836-4598
-  journal: Computer Methods and Programs in Biomedicine
+  journal: Bioengineering
   year: 2026
-  notes: "Manuscript prepared for submission; add article DOI after publication."
+  notes: "Manuscript prepared for submission to Bioengineering (MDPI); add article DOI after publication."
