@@ -74,7 +74,7 @@ Each component has its own Zenodo record, with the authors of that component and
 it accompanies. `aorta-mesh-morphing` is archived through this repository's GitHub releases
 (v1.0.1: [10.5281/zenodo.21925399](https://doi.org/10.5281/zenodo.21925399));
 `ataa-stress-surrogate` is archived as a separate record
-(v1.0.0: [10.5281/zenodo.24291234](https://doi.org/10.5281/zenodo.24291234)).
+(v1.1.0: [10.5281/zenodo.25246915](https://doi.org/10.5281/zenodo.25246915); v1.0.0: [10.5281/zenodo.24291234](https://doi.org/10.5281/zenodo.24291234)).
 
 ## Licence and citation
 

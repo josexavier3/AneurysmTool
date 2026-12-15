@@ -1,0 +1,66 @@
+{
+  "fixed_kpa": 3.3614323139190674,
+  "multiplier": 6.8265061378479,
+  "grouped": {
+    "n": 15480,
+    "geometries": 100,
+    "medians": {
+      "dnn_mae": 1.1438867279123432,
+      "pod_mae": 1.6690520540435565,
+      "spread": 0.6200718879699707,
+      "error": 0.8900847434997559
+    },
+    "paired_difference_kpa": -0.5354517159111348,
+    "dnn_lower": 100,
+    "paired_quartiles_kpa": [
+      -0.6893061639395772,
+      -0.3902561853260101
+    ],
+    "rho": 0.43122712271227115,
+    "pooled_pod_mae": 1.732654300830609,
+    "coverage": {
+      "raw": 0.6058785529715762,
+      "rescaled": 0.95,
+      "fixed": 0.95,
+      "matched": 0.9846899224806202
+    },
+    "counts": {
+      "raw": 9379,
+      "rescaled": 14706,
+      "fixed": 14706,
+      "matched": 15243
+    },
+    "mean_rescaled_halfwidth": 4.662833352451176
+  },
+  "patient": {
+    "n": 1740,
+    "geometries": 87,
+    "medians": {
+      "dnn_mae": 5.745252516192206,
+      "pod_mae": 5.889088474445188,
+      "spread": 0.592357873916626,
+      "error": 2.5708084106445312
+    },
+    "paired_difference_kpa": -0.12334628754255483,
+    "dnn_lower": 61,
+    "paired_quartiles_kpa": [
+      -0.3227399799483033,
+      0.03136947224992426
+    ],
+    "rho": 0.0717904789677043,
+    "pooled_pod_mae": 5.339406975659169,
+    "coverage": {
+      "raw": 0.30977011494252876,
+      "rescaled": 0.7005747126436782,
+      "fixed": 0.6362068965517241,
+      "matched": 0.7298850574712644
+    },
+    "counts": {
+      "raw": 539,
+      "rescaled": 1219,
+      "fixed": 1107,
+      "matched": 1270
+    },
+    "mean_rescaled_halfwidth": 4.509152829099515
+  }
+}

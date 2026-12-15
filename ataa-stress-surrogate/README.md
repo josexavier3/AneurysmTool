@@ -6,9 +6,11 @@ repository. It accompanies the
 manuscript *Accuracy and Predictive Uncertainty of Neural Network Surrogates for Finite Element
 Stress Fields on Synthetic and Imaging-Derived Aortic Geometries* (*Bioengineering*, MDPI).
 
-> **Released.** Version 1.0.0 is archived on Zenodo as its own record,
-> [doi:10.5281/zenodo.24291234](https://doi.org/10.5281/zenodo.24291234). Cite that DOI rather
-> than the `main` branch, which changes.
+> **Released.** Version 1.1.0 is archived on Zenodo as its own record,
+> [doi:10.5281/zenodo.25246915](https://doi.org/10.5281/zenodo.25246915). Cite that DOI rather
+> than the `main` branch, which changes. Version 1.1.0 adds `additional_analyses/`, which
+> replaces the File S1 supplement; version 1.0.0
+> ([doi:10.5281/zenodo.24291234](https://doi.org/10.5281/zenodo.24291234)) remains archived.
 
 The component contains the multilayer-perceptron definition, fitted scalers, a patient-free
 synthetic example, and the code used for geometry-grouped training and evaluation. The trained
@@ -47,7 +49,8 @@ ataa-stress-surrogate/
 |   |-- metrics.py
 |   `-- predict.py
 |-- tests/
-`-- pipeline/
+|-- pipeline/
+`-- additional_analyses/
 ```
 
 ## Use the patient-free example
@@ -95,6 +98,13 @@ The complete CSM arrays, patient-derived inputs, and trained weights are not dis
 public example validates the data and tensor interfaces. Model inference can be evaluated only
 when the user supplies a compatible checkpoint; reproducing the full manuscript analysis requires
 controlled access to the source data and frozen private evidence.
+
+## Additional analyses
+
+The `additional_analyses/` directory contains the scripts and aggregate JSON summaries for the
+stress-only ablation, the paired comparison with quadratic POD regression and the prediction-band
+analysis of the interior 95th percentile of stress. Its `README.md` gives the commands and explains
+each summary field. The summaries are readable without the private data.
 
 ## Data availability and privacy
 
